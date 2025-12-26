@@ -1,0 +1,38 @@
+
+SPAM CLASSIFIER MODELING REPORT
+============================================================
+
+DATASET INFORMATION:
+- Total emails: 4210
+- Spam emails: 1679 (39.9%)
+- Non-spam emails: 2531 (60.1%)
+- Features: 57
+- No duplicates found
+
+BEST MODEL: AdaBoost
+- Test Accuracy: 0.9351
+- Test Precision: 0.9360
+- Test Recall: 0.8988
+- Test F1-Score: 0.9170
+
+KEY FINDINGS:
+1. Most important features for spam detection:
+   - Character frequency (exclamation marks, dollar signs)
+   - Capital letter usage patterns
+   - Keywords like 'remove', 'free', 'order'
+
+2. Model performance comparison:
+              Model  Accuracy  Precision   Recall  F1-Score
+           AdaBoost  0.935075   0.935950 0.898810  0.917004
+      Random Forest  0.934283   0.932238 0.900794  0.916246
+  Gradient Boosting  0.931908   0.930041 0.896825  0.913131
+Logistic Regression  0.926366   0.920245 0.892857  0.906344
+      Decision Tree  0.906572   0.887550 0.876984  0.882236
+
+3. Ensemble methods (Random Forest, Gradient Boosting) generally outperform 
+   single models, with Random Forest achieving the best balance of 
+   precision and recall.
+
+MODEL FILES SAVED:
+1. best_spam_classifier_adaboost.pkl - Best model for deployment
+2. all_spam_models.pkl - All models for comparison
